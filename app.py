@@ -48,7 +48,17 @@ class About(Page):
     Parser: type[BasePageParser] = MarkdownPageParser
     parser_extras: dict[str, list[str]] = {"markdown_extras": MD_EXTRAS}
 
+@app.page
+class Error404(Page):
+    path_name = "content/404.html"
+    template = "_404.html"
+    slug_only_url = False
 
+# @app.page
+# class SiteMapXml(Page):
+#     path_name = "site_map.xml"
+#     template = "sitemap.xml"
+#     slug_only_url = False
 
 @app.collection
 class News(Blog):
