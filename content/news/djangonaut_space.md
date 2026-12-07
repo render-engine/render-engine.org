@@ -15,5 +15,5 @@ thank you for their contributions to the project!
 [![Djangonaut Space][djangonaut-logo]][Djangonaut Space]
 
 [Djangonaut Space]: https://djangonaut.space
-[djangonaut-logo]: /img/main-logo-transparent.svg 
+[djangonaut-logo]: /img/main-logo-transparent.svg
 [Dan Shernicoff]: https://brassnet.biz
