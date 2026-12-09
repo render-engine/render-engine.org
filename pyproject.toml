@@ -10,6 +10,17 @@ dependencies = [
     "render-engine-cli==2025.11.1",
 ]
 
+[dependency-groups]
+dev = [
+  "prek==0.5.9",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
 [tool.render-engine.cli]
 site = "app"
 module = "app"

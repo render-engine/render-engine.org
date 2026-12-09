@@ -132,7 +132,7 @@ img.re_logo {
   overflow: clip;
   background-color: rgb(233 238 235 / 60%);
   text-decoration: none;
-  width: 95%;  
+  width: 95%;
   border: 1px solid black;
   border-radius: 7px 0 15px 0;
 }
@@ -186,7 +186,7 @@ img.re_logo {
   .container {
     width: 95%;
   }
-  
+
   /* If we are rendering on a smaller screen in landscape the sticky
    * items end up using all of the display. Use `relative` positioning
    * to keep them at the top and bottom just not sticky. */
@@ -207,7 +207,7 @@ img.re_logo {
   .container {
     width: 98%;
   }
- 
+
   /* If we are rendering on a smaller screen in landscape the sticky
    * items end up using all of the display. Use `relative` positioning
    * to keep them at the top and bottom just not sticky. */
@@ -247,4 +247,3 @@ img.re_logo {
 .collection {
   border-top: 1px solid black;
 }
-

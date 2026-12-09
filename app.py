@@ -1,9 +1,10 @@
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable, Any
+from typing import Any
 
+from re_plugin_pack import LatestEntries
 from render_engine import BasePageParser, Blog, Page, Site
 from render_engine_markdown import MarkdownPageParser
-from re_plugin_pack import LatestEntries
 
 MD_EXTRAS: list[str] = [
     "link-shortrefs",
@@ -41,13 +42,13 @@ class Index(Page):
         )
     ]
 
+
 @app.page
 class About(Page):
     template = "page.html"
     content_path = "content/about.md"
     Parser: type[BasePageParser] = MarkdownPageParser
     parser_extras: dict[str, list[str]] = {"markdown_extras": MD_EXTRAS}
-
 
 
 @app.collection

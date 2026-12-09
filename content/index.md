@@ -3,8 +3,8 @@ title: Render Engine
 slug: index
 ---
 <!-- markdownlint-disable -->
-[![PyTest][pytest-badge]][pytest-action] ![genbadge-coverage][coverage-badge] [![Discord][discord-badge]][discord-link] 
-<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section --> 
+[![PyTest][pytest-badge]][pytest-action] ![genbadge-coverage][coverage-badge] [![Discord][discord-badge]][discord-link]
+<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [![All Contributors](https://img.shields.io/badge/all_contributors-21-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 <!-- markdownlint-restore -->
@@ -26,8 +26,6 @@ To checkout the source code, please see our [repositories].
 
 Render Engine is an open source project and encourages the community to contribute. If you are interested,
 please checkout the [contributing guidelines] and feel free to inquire about any unassigned [issue].
-
-
 
 [documentation]: https://render-engine.readthedocs.io
 [repositories]: https://github.com/render-engine
