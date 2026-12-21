@@ -30,7 +30,7 @@ app.site_vars.update(
 @app.page
 class Index(Page):
     template = "index.html"
-    content_path = "content/index.md"
+    content_path = "README.md"
     Parser: type[BasePageParser] = MarkdownPageParser
     parser_extras: dict[str, list[str]] = {"markdown_extras": MD_EXTRAS}
     plugins: list[tuple[Callable, dict[str, Any]] | Callable] = [
