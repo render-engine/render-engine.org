@@ -1,0 +1,16 @@
+{% extends '_base.html' %}
+{% block content %}
+<div class="container not-found">
+    <div class="achievement">
+        <span class="trophy" aria-hidden="true">🏆</span>
+        <div>
+            <h1>{{ title }}</h1>
+            <p>You've found the page that doesn't exist!</p>
+        </div>
+    </div>
+    <p>
+        <a href="{{ 'index' | url_for }}"
+           onclick="if (history.length > 1) { history.back(); return false; }">Return to the previous page</a>
+    </p>
+</div>
+{% endblock %}
