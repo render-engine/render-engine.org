@@ -60,5 +60,13 @@ class News(Blog):
     parser_extras: dict[str, list[str]] = {"markdown_extras": MD_EXTRAS}
 
 
+@app.page
+class NotFound(Page):
+    title = "404: Achievement unlocked"
+    slug = "404"
+    template = "error_404.html"
+    path_name = "404.html"
+
+
 if __name__ == "__main__":
     app.render()
